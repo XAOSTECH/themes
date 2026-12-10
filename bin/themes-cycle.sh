@@ -63,7 +63,7 @@ themes_cycle() {
         _tc_n=$#
         # $RANDOM is provided by bash and zsh; fall back to the PID elsewhere.
         _tc_rand="${RANDOM:-$$}"
-        _tc_i=$(( (_tc_rand % _tc_n) + 1 ))
+        _tc_i=$(((_tc_rand % _tc_n) + 1))
         eval "_tc_pick=\${$_tc_i}"
         _themes_apply "$_tc_pick" && return 0
     fi
