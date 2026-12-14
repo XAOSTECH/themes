@@ -1,13 +1,16 @@
 
-## [0.1.0] - 2026-11-16 (re-release)
+## [0.1.0] - 2026-12-14 (re-release)
 
 ### Added
 - add runtime palette cycler for kitty and starship
 
 ### Fixed
+- apply ShellCheck, shfmt and CodeQL remediation
 - use host-agnostic paths and correct theme layout in GTK readme
 
 ### Changed
+- chore(dc-init): load workflows,actions,docs
+- chore(workflows): update source-resolved action dependencies
 - chore: humanise hard-wrapped comments and prose
 - chore(dc-init): update workflows,actions,docs
 - docs(README): document the runtime palette cycler
